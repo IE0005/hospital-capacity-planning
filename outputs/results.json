@@ -1,0 +1,134 @@
+{
+  "capacity": {
+    "A": {
+      "admissions_per_day": 81.95,
+      "mean_los": 3.27,
+      "littles_law_L": 268.03,
+      "mean_census": 268.2,
+      "p95_census": 292.75,
+      "max_census": 307.0,
+      "beds_85pct_occ": 316.0,
+      "beds_p95": 293.0,
+      "beds_erlang_1pct": 291.0,
+      "beds_erlang_5pct": 268.0,
+      "rn_per_shift_avg": 54.0,
+      "rn_per_shift_p95": 59.0
+    },
+    "B": {
+      "admissions_per_day": 81.96,
+      "mean_los": 3.28,
+      "littles_law_L": 269.13,
+      "mean_census": 269.27,
+      "p95_census": 293.75,
+      "max_census": 310.0,
+      "beds_85pct_occ": 317.0,
+      "beds_p95": 294.0,
+      "beds_erlang_1pct": 292.0,
+      "beds_erlang_5pct": 269.0,
+      "rn_per_shift_avg": 54.0,
+      "rn_per_shift_p95": 59.0
+    },
+    "C": {
+      "admissions_per_day": 12.79,
+      "mean_los": 4.89,
+      "littles_law_L": 62.56,
+      "mean_census": 62.68,
+      "p95_census": 76.75,
+      "max_census": 92.0,
+      "beds_85pct_occ": 74.0,
+      "beds_p95": 77.0,
+      "beds_erlang_1pct": 77.0,
+      "beds_erlang_5pct": 68.0,
+      "rn_per_shift_avg": 13.0,
+      "rn_per_shift_p95": 16.0
+    },
+    "D": {
+      "admissions_per_day": 12.29,
+      "mean_los": 4.83,
+      "littles_law_L": 59.32,
+      "mean_census": 59.34,
+      "p95_census": 74.0,
+      "max_census": 83.0,
+      "beds_85pct_occ": 70.0,
+      "beds_p95": 74.0,
+      "beds_erlang_1pct": 74.0,
+      "beds_erlang_5pct": 65.0,
+      "rn_per_shift_avg": 12.0,
+      "rn_per_shift_p95": 15.0
+    },
+    "E": {
+      "admissions_per_day": 83.86,
+      "mean_los": 5.16,
+      "littles_law_L": 432.54,
+      "mean_census": 431.95,
+      "p95_census": 463.0,
+      "max_census": 478.0,
+      "beds_85pct_occ": 509.0,
+      "beds_p95": 463.0,
+      "beds_erlang_1pct": 459.0,
+      "beds_erlang_5pct": 432.0,
+      "rn_per_shift_avg": 87.0,
+      "rn_per_shift_p95": 93.0
+    },
+    "System": {
+      "admissions_per_day": 272.84,
+      "mean_los": 4.0,
+      "littles_law_L": 1091.57,
+      "mean_census": 1091.44,
+      "p95_census": 1200.25,
+      "max_census": 1270.0,
+      "beds_85pct_occ": 1286.0,
+      "beds_p95": 1201.0,
+      "beds_erlang_1pct": 1193.0,
+      "beds_erlang_5pct": 1102.0,
+      "rn_per_shift_avg": 220.0,
+      "rn_per_shift_p95": 242.0
+    }
+  },
+  "system_mean_census": 1091.442196531792,
+  "system_peak_census": 1187.0,
+  "E_days_over_capacity_if_85pct_sizing": 0.0,
+  "E_days_over_95pct_if_85pct_sizing": 0.0,
+  "scenarios_E": {
+    "Current": {
+      "mean_los": 5.16,
+      "mean_census": 431.95,
+      "beds_85pct": 509.0,
+      "p95_census": 463.0,
+      "rn_per_shift": 87.0,
+      "beds_vs_current": 0.0
+    },
+    "LOS -0.25 day": {
+      "mean_los": 4.91,
+      "mean_census": 411.25,
+      "beds_85pct": 484.0,
+      "p95_census": 441.75,
+      "rn_per_shift": 83.0,
+      "beds_vs_current": -25.0
+    },
+    "LOS -0.5 day": {
+      "mean_los": 4.66,
+      "mean_census": 390.09,
+      "beds_85pct": 459.0,
+      "p95_census": 419.0,
+      "rn_per_shift": 79.0,
+      "beds_vs_current": -50.0
+    },
+    "Demand +10%": {
+      "mean_los": 5.16,
+      "mean_census": 467.08,
+      "beds_85pct": 550.0,
+      "p95_census": 504.0,
+      "rn_per_shift": 94.0,
+      "beds_vs_current": 41.0
+    },
+    "Demand +10% & LOS -0.5": {
+      "mean_los": 4.66,
+      "mean_census": 421.17,
+      "beds_85pct": 496.0,
+      "p95_census": 457.0,
+      "rn_per_shift": 85.0,
+      "beds_vs_current": -13.0
+    }
+  }
+}
